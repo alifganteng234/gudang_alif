@@ -1,0 +1,27 @@
+body {
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+.nav-item-sidebar {
+  transition: all 0.25s ease;
+}
+
+.nav-item-sidebar:hover {
+  transform: translateX(4px);
+}
+
+.nav-item-sidebar .bi {
+  font-size: 1.05rem;
+  margin-right: 0.75rem;
+  line-height: 1;
+}
+
+.icon-svg {
+  width: 20px;
+  height: 20px;
+  stroke: currentColor;
+  stroke-width: 2;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
